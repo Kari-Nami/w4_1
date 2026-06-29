@@ -24,6 +24,13 @@
             background-color: blue;
             color: white;
         }
+
+        .submit-row {
+            display: flex;
+            justify-content: flex-end;
+
+            /*border: aquamarine solid 1px;*/
+        }
     </style>
 </head>
 <body>
@@ -96,7 +103,9 @@
         </div>
     </fieldset>
 
-    <input type="submit" class="submit-button" id="submitForm" value="Submit Form">
+    <div class="submit-row">
+        <input type="submit" class="submit-button" id="submitForm" value="Submit Form">
+    </div>
 </form>
 </body>
 </html>
