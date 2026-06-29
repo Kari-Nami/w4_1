@@ -1,0 +1,102 @@
+<html>
+<head>
+    <title>Title</title>
+    <style>
+        fieldset {
+            border-radius: 0.5rem;
+        }
+
+        .form-row {
+            display: flex;
+            align-items: flex-start;
+            margin: 0.5rem 0;
+        }
+
+        .form-row label {
+            width: 15%;
+        }
+
+        .submit-button {
+            margin: 0.5rem;
+            padding: 0.2rem 0.5rem;
+            border-radius: 0.3rem;
+
+            background-color: blue;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+<form action="https://teach-backend-fawn.vercel.app/api/product" method="POST">
+
+    <fieldset>
+        <legend>General Info</legend>
+
+        <div class="form-row">
+            <label for="itemName">Item Name</label>
+            <input type="text" id="itemName">
+        </div>
+
+        <div class="form-row">
+            <label for="itemDescription">Item Description</label>
+            <textarea id="itemDescription" cols="50" rows="5"></textarea>
+        </div>
+        <div class="form-row">
+            <label for="category">Category</label>
+            <select id="category">
+                <option value="NotSpecified">Not Specified</option>
+                <option value="consumption">Consumption</option>
+                <option value="household">Household</option>
+                <option value="electronic">Electronic</option>
+                <option value="gadget">Gadget</option>
+            </select>
+        </div>
+    </fieldset>
+
+    <fieldset>
+        <legend>Misc.</legend>
+
+        <div class="form-row">
+            <label for="inventoryAmount">Inventory Amount</label>
+            <input type="number" id="inventoryAmount" min="0"><br/>
+        </div>
+
+        <div class="form-row">
+            <label for="listPrice">List Price</label>
+            <input type="number" id="listPrice"><br/>
+        </div>
+
+        <div class="form-row">
+            <label>Available Stores</label>
+
+            <input type="checkbox" id="BKK" name="availableStore[]">
+            <label for="BKK">Bangkok</label>
+            <input type="checkbox" id="PTY" name="availableStore[]">
+            <label for="PTY">Pattaya</label>
+            <input type="checkbox" id="PH" name="availableStore[]">
+            <label for="PH">Phuket</label><br/>
+        </div>
+
+        <div class="form-row">
+            <label>Status</label>
+
+            <input type="radio" id="active">
+            <label for="active">Active</label>
+            <input type="radio" id="inactive">
+            <label for="inactive">Inactive</label>
+        </div>
+    </fieldset>
+
+    <fieldset>
+        <legend>Staff</legend>
+
+        <div class="form-row">
+            <label for="staffEmail">Staff Email</label>
+            <input type="email" id="staffEmail">
+        </div>
+    </fieldset>
+
+    <input type="submit" class="submit-button" id="submitForm" value="Submit Form">
+</form>
+</body>
+</html>
